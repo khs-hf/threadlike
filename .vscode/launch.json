@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "iOS Simulator (iPhone 16 Pro)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "D115DB64-6B8A-4CA9-A55D-CEE2B3820377",
+      "flutterMode": "debug",
+      "args": ["--flavor", ""]
+    },
+    {
+      "name": "iOS (Release)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "D115DB64-6B8A-4CA9-A55D-CEE2B3820377",
+      "flutterMode": "release"
+    },
+    {
+      "name": "Android (Debug)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "android",
+      "flutterMode": "debug"
+    },
+    {
+      "name": "macOS (Debug)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "macos",
+      "flutterMode": "debug"
+    },
+    {
+      "name": "Web – Chrome (Debug)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "flutterMode": "debug"
+    },
+    {
+      "name": "Web – Chrome (Profile)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "flutterMode": "profile"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "All Platforms",
+      "configurations": [
+        "iOS Simulator (iPhone 16 Pro)",
+        "Android (Debug)",
+        "macOS (Debug)",
+        "Web – Chrome (Debug)"
+      ]
+    }
+  ]
+}
